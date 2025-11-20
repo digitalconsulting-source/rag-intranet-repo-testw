@@ -1,0 +1,5 @@
+site_name: RAG for Intranet Application Docs
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
